@@ -5634,10 +5634,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:^6.9.13":
-  version: 6.10.0
-  resolution: "nodemailer@npm:6.10.0"
-  checksum: 10c0/39fd35d65b021b94c968eeac82a66dd843021b6ba53c659d01b1dd4cda73b6a2f96e20facfe500efa4b8d3f1cb23df10245c6c86b2bde5f806691ed17ce87826
+"nodemailer@npm:^7.0.11":
+  version: 7.0.12
+  resolution: "nodemailer@npm:7.0.12"
+  checksum: 10c0/b03948744423386b5fd7cb5bdf60797f2f71c4d3db202eedf7e0037429b5887cb90b641e7ca244af3b96e0b76949e3135cba96336fb0d3ade00ae33727ca8cf8
   languageName: node
   linkType: hard
 
@@ -5739,7 +5739,7 @@ __metadata:
     nock: "npm:^14.0.0"
     node-fetch: "npm:^3.3.2"
     node-html-parser: "npm:^7.0.1"
-    nodemailer: "npm:^6.9.13"
+    nodemailer: "npm:^7.0.11"
     prettier: "npm:^3.2.5"
     sleep-promise: "npm:^9.1.0"
     tempy: "npm:^3.1.0"
